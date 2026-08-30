@@ -1,0 +1,19 @@
+# fintech-inbound-sms-risk-service
+
+> Typed Node service for reviewing payment approvals received by SMS.
+
+## What this repository proves
+
+User outcome: A focused webhook decision rule with an audit notification and runnable test.
+Use case: inbound-payment-replies
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `sms.send`
+
+Infrai capabilities used: sms.send
+Runnable entry points: see README.md
+Verification sources: `src/inbound_sms_service.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
